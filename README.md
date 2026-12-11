@@ -31,7 +31,7 @@ Also check out the [Frontend](https://github.com/geniusjoelraj/AuctionV2Frontend
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/TheRealLeszkon/AuctionV2.git
 cd your-repo-name
 
 # Verify prerequisites
